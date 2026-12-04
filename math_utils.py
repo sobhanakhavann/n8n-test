@@ -27,9 +27,8 @@ def is_prime(n: int) -> bool:
     if n % 2 == 0:
         return False
     # Check odd divisors up to sqrt(n)
-    limit = int(n ** 0.5)
     i = 3
-    while i <= limit:
+    while i * i <= n:
         if n % i == 0:
             return False
         i += 2
