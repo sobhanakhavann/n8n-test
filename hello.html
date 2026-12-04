@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <title>Hello Button</title>
+  </head>
+  <body>
+    <button id="helloBtn">Click me</button>
+    <div id="output" role="status" aria-live="polite" style="margin-top:8px;"></div>
+
+    <script>
+      // When the button is clicked, show a hello message
+      document.getElementById('helloBtn').addEventListener('click', function() {
+        document.getElementById('output').textContent = 'Hello!';
+      });
+    </script>
+  </body>
+</html>
